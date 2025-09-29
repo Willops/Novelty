@@ -1,0 +1,26 @@
+{
+  //Put an item code here if you want to manually define what novelty groups it gets
+  //For example, if you want Aqua Vitae to have an extra novelty group, define it here
+  //If you add any completely new groups, you will need to define them in the lang fine
+
+  //Vanilla
+  "ciderportion-pomegranate": [ "wineportion", "pomegranate" ],
+  "ciderportion-rice": [ "wineportion", "rice" ],
+  "ciderportion-pear": [ "ciderciderportion", "pear" ],
+  "redmeat-vintage": [ "mysterymeat", "vintage" ],
+  "cheese-blue": [ "bluecheese" ],
+
+  //Floral Zones
+  "ciderportion-agavetequilana": [ "tequilaportion", "agavetequilana" ],
+  "spiritportion-agavetequiliana": [ "vodkaportion", "agavetequilana" ],
+  "ciderportion-juniperuscommunis": [ "wineportion", "juniperuscommunis" ],
+  "spiritportion-juniperuscommunis": [ "brandyportion", "juniperuscommunis" ],
+  "spiritportion-vanillaextract": [ "vanillaextract" ],
+
+  //Bone Broth
+  "bonebrothportion": [ "brothportion" ],
+  "vegetablebrothportion": [ "brothportion" ],
+  "chickenbrothportion": [ "brothportion", "poultry" ],
+  "redmeatbrothportion": [ "brothportion", "redmeat" ],
+  "fishbrothportion": [ "brothportion", "fish" ]
+}

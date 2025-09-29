@@ -1,0 +1,23 @@
+{
+  //multiplier on how much novelty is taken from a food when it's eaten, default 1.3
+  //by default, eating 1500 saturation of a food will take about 60% of it's current novelty
+  "noveltytakenmultiplier": 1.3,
+
+  //flat amount of novelty restored to every food per 1500 saturation eaten, default 0.3
+  "noveltyrestoredrate": 0.3,
+
+  //maximum amount of novelty contained in a food, default 10
+  "noveltymaximum": 10,
+
+  //max value of the damage buff, default 30%
+  "damagebuff": 0.3,
+
+  //max value of the mining speed buff, default 20%
+  "miningbuff": 0.2,
+
+  //how fast the novelty bar decays, default 4% of it's accumulated value per 1500 saturation lost
+  "noveltydecayrate": 4,
+
+  //how much novelty you will lose on death, default 30% of it's accumulated value
+  "noveltydeathloss": 0.3
+}

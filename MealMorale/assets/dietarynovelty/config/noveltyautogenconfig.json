@@ -1,0 +1,151 @@
+{
+  //the autogen system attempts to automatically assign novelty groups based on item code segments
+  //so for example "bread-rye" would get the "bread" and "rye" novelty groups
+
+  //vanilla config
+  //food code segments to be ignored and not assigned novelty groups
+  "charred": "ignore",
+  "partbaked": "ignore",
+  "perfect": "ignore",
+  "treeseed": "ignore",
+  "mushroom": "ignore",
+  "north": "ignore",
+  "normal": "ignore",
+  "fruit": "ignore",
+  "grain": "ignore",
+  "vegetable": "ignore",
+  "pickledvegetable": "ignore",
+  "cured": "ignore",
+  "cooked": "ignore",
+  "raw": "ignore",
+  "4slice": "ignore",
+  "1slice": "ignore",
+  "waxedcheddar": "ignore",
+  "juiceportion": "ignore",
+  "legume": "ignore",
+  "pickledlegume": "ignore",
+  "chicken": "ignore",
+  "cheese": "ignore",
+  "dough": "ignore",
+  "stick": "ignore",
+
+  //food code segments to be converted to other codes
+  "honeycomb": "honeyportion",
+
+  //container code segments to be included (all container codes are ignored by default)
+  "pie": "include",
+
+  //item code segments marked as "parse" will attempt to assign additional novelty groups based
+  //on the english translation, rather than purely item codes, in case you want to further
+  //subdivide certain code segments like "ciderportion" or "spiritportion"
+
+  //i.e. if an item code contains "ciderportion", check to see if it's item name
+  //contains the word "wine", and if it does give it the "wineportion" novelty group
+  "ciderportion": "parse",
+  "spiritportion": "parse",
+
+  "parsing:wine": "wineportion",
+  "parsing:ale": "aleportion",
+  "parsing:cider": "parsedciderportion",
+  "parsing:brandy": "brandyportion",
+  "parsing:whiskey": "whiskeyportion",
+  "parsing:vodka": "vodkaportion",
+
+  //Primitive Survival config
+  "ovulated": "ignore",
+  "common": "ignore",
+  "yellowtail": "ignore",
+  "tuna": "ignore",
+  "pink": "ignore",
+  "wolf": "ignore",
+  "great": "ignore",
+  "silver": "ignore",
+  "sea": "ignore",
+  "pacific": "ignore",
+  "cape": "ignore",
+  "atlantic": "ignore",
+  "alaska": "ignore",
+  "curedsmokedmeat": "ignore",
+  "jerky": "ignore",
+  "smokedmeat": "ignore",
+
+  "fisheggscooked": "fisheggs",
+  "fishfillet": "fish",
+  "psfish": "fish",
+  "pssaltwaterfish": "fish",
+
+  //Wildcraft config
+  "flower": "ignore",
+  "nut": "ignore",
+  "leaves": "ignore",
+
+  "dwarfpinecone": "dwarfpinenut",
+  "bakedsoya": "soybean",
+  "pittedyew": "yew",
+  "greenstrawberry": "strawberry",
+  "gardenstrawberry": "strawberry",
+  "pittedcherry": "cherry",
+  "pittedmazzard": "mazzard",
+  "pittedapricot": "apricot",
+  "pittedbreadfruit": "breadfruit",
+  "pittedmarang": "marang",
+  "pittedjackfruit": "jackfruit",
+  "pittedcempedek": "cempedek",
+  "pittedbeachalmond": "beackalmondwhole",
+  "cashewwhole": "cashewapple",
+  "pittedchinaberry": "chinaberry",
+  "blacknightshadeunripe": "blacknightshade",
+  "breadnutbaked": "breadnut",
+  "peanutground": "peanut",
+  "almondground": "almond",
+  "apricotpitground": "apricot",
+  "caperberry": "caper",
+  "soakedsoybean": "soybean",
+
+  "parsing:liqueur": "liqueurportion", //for parsing
+  "parsing:ambrosia": "ambrosiaportion",
+
+  //Floral Zones config
+  "blue": "ignore",
+  "purple": "ignore",
+  "red": "ignore",
+  "black": "ignore",
+  "yellow": "ignore",
+  "green": "ignore",
+  "white": "ignore",
+  "aquaticplant": "ignore",
+
+  "acoelorrhaphewrightii": "sabalpalmetto",
+  "sabaletonia": "sabalpalmetto",
+  "sabalmiamiensis": "sabalpalmetto",
+  "sabalminor": "sabalpalmetto",
+  "armoraciarusticanaprepared": "armoraciarusticana",
+
+  "parsing:oil": "oilportion", //for parsing
+  "parsing:kefir": "kefirportion",
+
+  //Long Term Food config
+  "salt": "ignore",
+  "dry": "ignore",
+  "grind": "ignore",
+  "bar": "ignore",
+  "vintageraw": "ignore",
+  "pickled": "ignore",
+
+  "mushroompatebar": "mushroompate",
+  "saltmilkportion": "milkportion",
+
+  //Butchering config
+  "smoked": "ignore",
+  "none": "ignore",
+  "healing": "ignore",
+  "curedhealing": "ignore",
+  "bloodsausage": "ignore",
+  "blackpudding": "ignore",
+
+  //Soap and Lye: Bloom and Lather
+  "fresh": "ignore",
+  "dried": "ignore",
+
+  "tea": "teaportion"
+}

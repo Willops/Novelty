@@ -1,0 +1,13 @@
+{
+    "type": "code",
+    "modid": "novelty",
+    "name": "Novelty!",
+    "authors": [
+        "Willops"
+    ],
+    "description": "Adds a damage and mining speed buff for eating varied meals.",
+    "version": "1.0.12",
+    "dependencies": {
+        "game": ""
+    }
+}
